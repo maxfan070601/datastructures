@@ -1,0 +1,11 @@
+Patrol
+orange
+ifenemy 7
+right
+hop
+go 1
+left
+infect
+right
+infect
+go 1

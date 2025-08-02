@@ -1,0 +1,9 @@
+Godtrap
+green
+ifenemy 6
+ifenemyleft 6
+ifenemyright 6
+left
+go 1
+infect
+go 1
